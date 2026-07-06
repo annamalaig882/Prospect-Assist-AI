@@ -1,0 +1,9 @@
+{
+  "name": "prospect-assist-ai",
+  "private": true,
+  "scripts": {
+    "dev": "docker compose up --build",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "lint": "npm --prefix backend run lint && npm --prefix frontend run lint"
+  }
+}

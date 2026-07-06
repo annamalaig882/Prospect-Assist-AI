@@ -1,0 +1,14 @@
+node_modules
+**/node_modules
+dist
+**/dist
+build
+coverage
+.env
+.env.*
+.git
+.gitignore
+*.log
+.DS_Store
+.vscode
+uploads
